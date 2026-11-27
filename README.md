@@ -1,4 +1,4 @@
-# Beyond Proximity: Mapping Invisible Food Deserts via Geospatial AI
+# Beyond Proximity — York Region Food Deserts
 
 **Author:** Steven Xu  
 **Role:** Lead Developer / Researcher  
@@ -10,7 +10,7 @@ Despite being one of Canada's most affluent municipalities, York Region has seen
 **Beyond Proximity** is a Python-based Operations Research model. It proves that geographic proximity to a food bank does not equal accessibility. By utilizing Graph Theory and a custom A* pathfinding algorithm, this project calculates the actual transit friction vulnerable families face, revealing hidden "Food Deserts" in affluent suburbs.
 
 ### 🔗 Live Interactive Map
-👉 **[Click here to view the live Food Desert Heatmap]( https://TheLoveOfWisdom.github.io/Beyond-Proximity/york_region_food_deserts.html )**
+**[Click here to view the live Food Desert Heatmap]( https://TheLoveOfWisdom.github.io/Beyond-Proximity/york_region_food_deserts.html )**
 
 ---
 
@@ -27,7 +27,7 @@ FAFI penalizes routes based on logistical realities:
 ## 📊 Key Findings (The "Missing Middle")
 The final visualization filters out ultra-wealthy neighborhoods to isolate the working-class and vulnerable populations (Median After-Tax Income < $95k). 
 - **Yellow Zones:** Low income, but low friction (System is working).
-- **Dark Red Zones:** Low income + High friction (**True Food Deserts**).
+- **Dark Red Zones:** Low income + High friction (True Food Deserts**).
 
 ---
 
@@ -39,8 +39,8 @@ The final visualization filters out ultra-wealthy neighborhoods to isolate the w
 
 ---
 
-## 🚀 How to Run Locally (For Developers)
-1. Clone the repository: `git clone https://github.com/yourusername/York-Region-Food-Bank.git`
+## 🚀 How to Run Locally
+1. Clone the repository: `git clone https://github.com/TheLoveOfWisdom/Beyond-Proximity.git`
 2. Create virtual environment: `python3 -m venv venv`
 3. Install dependencies: `pip install pandas geopandas osmnx networkx folium branca`
 4. Run scripts in the `/src` folder in sequential order (01 to 06).
